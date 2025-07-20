@@ -1,6 +1,6 @@
 # Hi, I'm Vishank Mishra 😎
 
-![Intro GIF](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
+<!--- ![Intro GIF](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
 
 I'm a Computer Engineering graduate, aspiring **Full Stack Web Developer**, and currently focused on mastering the **MERN stack**. I’m building my portfolio, learning by doing, and applying for real-world opportunities to grow fast.
 
