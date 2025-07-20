@@ -4,7 +4,7 @@
 
 I'm a Computer Engineering graduate, aspiring **Full Stack Web Developer**, and currently focused on mastering the **MERN stack**. I’m building my portfolio, learning by doing, and applying for real-world opportunities to grow fast.
 
-🚀 MERN Stack Learner | 📚 Self-Taught Coder | 🎯 2025 Goal: First Web Dev Job
+🚀 MERN Stack Learner | 📚 Self-Taught Coder | 🎯 2025 Goal: Launch my first SaaS!
 
 ![Profile Views](https://komarev.com/ghpvc/?username=VishankMishra&style=flat-square&color=4F8CC9)
 [![GitHub followers](https://img.shields.io/github/followers/VishankMishra?label=Follow&style=social)](https://github.com/VishankMishra)
