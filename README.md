@@ -12,21 +12,11 @@
   </a>
 
   <p>
-    <a href="https://www.vishankmishra.com">
-      <img src="https://img.shields.io/badge/Portfolio-vishankmishra.com-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://www.linkedin.com/in/vishankmishra/">
-      <img src="https://img.shields.io/badge/LinkedIn-vishankmishra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:iamvishankmishra@gmail.com">
-      <img src="https://img.shields.io/badge/Email-iamvishankmishra%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://www.jetir.org/papers/JETIR2504985.pdf">
-      <img src="https://img.shields.io/badge/Paper-JETIR2504985-38BDF8?style=for-the-badge&logo=googlescholar&logoColor=white" alt="JETIR Publication" />
-    </a>
-    <a href="https://x.com/VishankMishra">
-      <img src="https://img.shields.io/badge/X-@VishankMishra-111827?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
-    </a>
+    <a href="https://www.vishankmishra.com"><img src="https://img.shields.io/badge/Portfolio-vishankmishra.com-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/vishankmishra/"><img src="https://img.shields.io/badge/LinkedIn-vishankmishra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:iamvishankmishra@gmail.com"><img src="https://img.shields.io/badge/Email-iamvishankmishra%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://www.jetir.org/papers/JETIR2504985.pdf"><img src="https://img.shields.io/badge/Paper-JETIR2504985-38BDF8?style=for-the-badge&logo=googlescholar&logoColor=white" alt="JETIR Publication" /></a>
+    <a href="https://x.com/VishankMishra"><img src="https://img.shields.io/badge/X-@VishankMishra-111827?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" /></a>
     <img src="https://komarev.com/ghpvc/?username=vishankmishra&style=for-the-badge&color=1F2937&label=VIEWS" alt="Profile Views" />
   </p>
 </div>
@@ -204,18 +194,10 @@ My strongest work sits where product ambiguity meets full-stack execution: turni
   <h3>Let's Build Something Meaningful</h3>
   <p>Open to <strong>Software Engineer</strong>, <strong>Full-Stack</strong>, <strong>Frontend</strong>, and <strong>Product Engineering</strong> opportunities.</p>
   <p>
-    <a href="https://www.vishankmishra.com">
-      <img src="https://img.shields.io/badge/Website-vishankmishra.com-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Website" />
-    </a>
-    <a href="https://www.linkedin.com/in/vishankmishra/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:iamvishankmishra@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Reach_Out-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://x.com/VishankMishra">
-      <img src="https://img.shields.io/badge/X-@VishankMishra-111827?style=flat-square&logo=x&logoColor=white" alt="X" />
-    </a>
+    <a href="https://www.vishankmishra.com"><img src="https://img.shields.io/badge/Website-vishankmishra.com-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Website" /></a>
+    <a href="https://www.linkedin.com/in/vishankmishra/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:iamvishankmishra@gmail.com"><img src="https://img.shields.io/badge/Email-Reach_Out-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://x.com/VishankMishra"><img src="https://img.shields.io/badge/X-@VishankMishra-111827?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   </p>
   <sub>Mumbai, India · Remote-Ready · Relocatable</sub>
 </div>
