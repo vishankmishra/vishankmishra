@@ -8,7 +8,7 @@
   <br /><br />
 
   <a href="https://www.vishankmishra.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=10B981&center=true&vCenter=true&width=720&lines=First+Engineering+Hire+%40+MagiQ+AI+(Singapore%2C+Remote);Next.js+16+%C2%B7+React+19+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+Python+FastMCP;ScryptSync+(JETIR2504985)+%C2%B7+SIH+2024+National+Finalist+Team+Lead;15M%2B+Contacts+Search+ETL+%C2%B7+OAuth+2.0+%2B+AES-256-GCM+CRM+Connectors" alt="Engineering Focus" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=10B981&center=true&vCenter=true&width=720&lines=Full-Stack+B2B+SaaS+%C2%B7+Next.js+16+%26+React+19;Security-Isolated+BFFs+%26+3-Tier+CRM+Connectors;15M%2B+Contacts+Search+ETL+%26+Python+FastMCP;Real-Time+CRDTs+%C2%B7+WebRTC+%C2%B7+Design+Systems" alt="Engineering capabilities: Full-Stack B2B SaaS, BFFs, 3-Tier CRM, 15M+ Search ETL, Python FastMCP, and Real-Time CRDTs" />
   </a>
 
   <p>
@@ -27,23 +27,21 @@
   <img alt="" src="./assets/divider-dark.svg" width="100%" />
 </picture>
 
-## Engineering Identity & Approach
+## Engineering Identity
 
-I am a Mumbai-based **Software & Product Engineer** (`B.E. Computer Engineering, 2025`) working at **MagiQ AI** as **Associate Software Engineer & First Engineering Hire** (`Jul 2025 – Present · Singapore, Remote`), reporting directly to the CTO.
+Product-minded **Software Engineer** building full-stack B2B SaaS products at **[MagiQ AI](https://magiqai.io/)**, partnering directly with the CTO to turn early product requirements into shipped software.
 
-My strongest work sits where product ambiguity meets full-stack execution: turning unstructured commercial and user workflows into crisp **React / Next.js / TypeScript** interfaces, security-isolated **BFF boundaries**, **Node.js / Python** service integrations, and measurable **growth & monetization systems**. Outside shipping code, I study how computing, first-principles philosophy, and visual composition shape software people genuinely enjoy using.
-
-<br />
+- **Designation:** Associate Software Engineer *(Jul 2025 – Present · Singapore, Remote)*
+- **Distinction:** First Engineering Hire
+- **Education:** B.E. Computer Engineering, University of Mumbai *(2025)*
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg" />
-    <img alt="Core Engineering Pillars" src="./assets/pillars-dark.svg" width="100%" />
+    <img alt="Core engineering pillars: 0-to-1 growth and pricing, BFF proxies and 3-tier CRM, and 15M+ search ETL and CRDT systems" src="./assets/pillars-dark.svg" width="100%" />
   </picture>
 </div>
-
-<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -51,43 +49,61 @@ My strongest work sits where product ambiguity meets full-stack execution: turni
   <img alt="" src="./assets/divider-dark.svg" width="100%" />
 </picture>
 
-## Featured Projects & Systems
+## Featured Work
 
-### 1. [ScryptSync — Real-Time Collaborative Coding & Interview Platform](https://github.com/vishankmishra/ScryptSync)
-`Team Lead & Developer` · `Primary Research Contributor & Co-author` · **Links:** [GitHub](https://github.com/vishankmishra/ScryptSync) · [Live App](https://lcinterviewer.rotec.dev/) · [JETIR2504985 Paper](https://www.jetir.org/papers/JETIR2504985.pdf)
+<div align="center">
+  <a href="https://magiqai.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-magiq-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-magiq-light.svg" />
+      <img alt="MagiQ AI B2B SaaS systems: Next.js 16 Email Verification BFF, 7-stage Analytics Portal and Pricing v3, HubSpot and Salesforce OAuth 2.0 CRM connectors, Python FastMCP server, and 15M+ Contacts Elasticsearch ETL" src="./assets/proj-magiq-dark.svg" width="100%" />
+    </picture>
+  </a>
+  <p>
+    <strong>MagiQ AI</strong> — Built Email Verification BFF, 7-stage growth &amp; <code>Pricing v3</code> systems, HubSpot/Salesforce CRM connectors, <code>FastMCP</code>, and 15M+ contacts ETL.<br />
+    <a href="https://magiqai.io/"><strong>MagiQ AI Platform</strong></a> ·
+    <a href="https://github.com/vishankmishra/new-landing-page-magiqai"><strong>Public Marketing Repo</strong></a>
+    <sub><em>(core company repositories hosted on private GitLab)</em></sub>
+  </p>
 
-- **Implemented Collaborative Platform:** Co-developed a browser-based coding and video-interview SPA (**React 18, TypeScript, Vite, Chakra UI**) uniting **Monaco Editor + Yjs (`y-monaco`) CRDT** synchronization, multi-participant **WebRTC conferencing**, shared whiteboards/notepads, and Video AI reporting (transcripts, summaries, Q&A, action items) via **`@superviz/react-sdk`**, **6-language Piston API v2** sandboxed execution, and **Firebase Cloud Firestore** snapshot versioning.
-- **Classroom Adoption & Recognition:** Adopted by **Universal Skill Tech** educators for remote coding instruction (live collaborative editing/execution, shared whiteboards, lecture/student notes, and downloadable student work). Selected **UCoE's Best Final-Year Major Project** and earned **Runner-Up at the Aavishkar Research Convention**.
-- **Co-Authored Research Publication:** Co-authored *"ScryptSync: Real time coding editor."* ([**JETIR2504985**](https://www.jetir.org/papers/JETIR2504985.pdf), Vol. 12, Issue 4, Apr 2025, pp. j559–j566), presenting broader conceptual system models (`Next.js`, `Express`, `Socket.io`, `glot.io`) distinctly from the live Vite/SuperViz implementation.
+  <a href="https://github.com/vishankmishra/ScryptSync">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-scryptsync-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-scryptsync-light.svg" />
+      <img alt="ScryptSync collaborative coding and interview SPA built with React 18, Monaco, Yjs CRDT, SuperViz WebRTC, Piston v2, and Firestore, Aavishkar Runner-Up and JETIR2504985 publication" src="./assets/proj-scryptsync-dark.svg" width="100%" />
+    </picture>
+  </a>
+  <p>
+    <strong>ScryptSync</strong> — Team Lead &amp; Co-Developer; adopted by Universal Skill Tech, Aavishkar Runner-Up, and published in <code>JETIR2504985</code>.<br />
+    <a href="https://github.com/vishankmishra/ScryptSync"><strong>GitHub Repo</strong></a> ·
+    <a href="https://lcinterviewer.rotec.dev/"><strong>Live App</strong></a> ·
+    <a href="https://www.jetir.org/papers/JETIR2504985.pdf"><strong>Published Paper (JETIR2504985)</strong></a>
+  </p>
 
----
+  <a href="https://github.com/HenriquesLee/SIH-Godot-Project">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-sih-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-sih-light.svg" />
+      <img alt="Sansthaein and Samvidhan SIH 2024 National Finals Godot 4.3 constitutional-literacy RPG with Flask, MongoDB, Gemini 1.5, and ~2,500 beta testers" src="./assets/proj-sih-dark.svg" width="100%" />
+    </picture>
+  </a>
+  <p>
+    <strong>Sansthaein &amp; Samvidhan</strong> — Team Lead of 6-member <em>Team Byte_Benders</em> (<code>SIH1699</code>); ~2,500 beta testers &amp; Ministry of Law &amp; Justice handover.<br />
+    <a href="https://github.com/HenriquesLee/SIH-Godot-Project"><strong>GitHub Repository (Team Byte_Benders)</strong></a>
+  </p>
 
-### 2. [Sansthaein & Samvidhan — Smart India Hackathon 2024 National Finals (`SIH1699`)](https://github.com/HenriquesLee/SIH-Godot-Project)
-`Team Lead & Co-Developer (6-Member Team Byte_Benders)` · `Ministry of Law & Justice` · **Link:** [GitHub Repository](https://github.com/HenriquesLee/SIH-Godot-Project)
-
-- **Constitutional Literacy RPG:** Co-developed an interactive 2D educational RPG in **Godot 4.3 / GDScript** integrated with **Python / Flask** and **MongoDB** REST APIs, a **Google Gemini 1.5-flash** constitutional Q&A and dynamic translation assistant, **YouTube Data API v3**, and 5 interactive learning mini-games.
-- **Beta Outreach & Ministry Handover:** Coordinated scenario design and outreach-driven beta testing across **~2,500 users** prior to presenting at the **SIH 2024 Software Edition National Grand Finale** (VTU Nodal Center, Dec 2024), completing handover to the Ministry of Law & Justice and continuing engineering collaboration.
-
----
-
-### 3. [MagiQ AI — B2B Sales-Intelligence SaaS (`Jul 2025 – Present`)](https://magiqai.io/)
-`Associate Software Engineer | First Engineering Hire` · `Singapore (Remote)` · **Public Repo:** [new-landing-page-magiqai](https://github.com/vishankmishra/new-landing-page-magiqai) *(core company repos hosted on private GitLab)*
-
-| System / Initiative | Architecture & Engineering Ownership |
-|---|---|
-| **Email Verification BFF & FastAPI Config** | Built a **6-API-route / 7-page Next.js 16 + TypeScript BFF** (`connect-src 'self'` CSP, Node `ReadableStream` `<=50 MB` CSV passthrough, `3s` React Query polling w/ `15m` stall guard, Zustand `50`-job persistence, `AbortController` timeouts) and stabilized **FastAPI / Celery** worker configs (`500K` queue bound, `200 req/min` rate limit). |
-| **Internal Growth Portal & Billing Ops** | Ideated and built a **Next.js 16** (App Router, Server Actions, `unstable_cache`, `Recharts`, `jsPDF`) portal consolidating **GA4 Data API, PostHog HogQL, PropelAuth, MongoDB, and billing admin APIs** into a canonical **7-stage user lifecycle funnel**. |
-| **HubSpot & Salesforce CRM Connectors** | Built complete **three-tier CRM connectors** spanning React config UIs, server-side Express BFF proxies, **OAuth 2.0 + HMAC state signing**, **AES-256-GCM** encrypted token vaults, field mapping, and batch synchronization. |
-| **15M+ Contacts ETL & Typesense R&D** | Co-built **Express v5 + Elasticsearch v9** Contacts APIs and CSV ETL pipelines supporting an aggregate dataset of **15M+ documented contacts across 1.25M+ companies (96.43% enrichment)**, plus a Dockerized **Typesense v0.25.2 + `all-MiniLM-L6-v2` (384-d)** hybrid search R&D PoC. |
-| **Python `FastMCP` & Outreach Modules** | Built a standalone **Python 3.11 `FastMCP`** server (3 typed ICP/quota tools across 8 countries, DI container, auth/quota middleware, `pytest`) and co-developed **Express v5** cold-outreach modules (Cloudflare DNS/DKIM/DMARC automation, `Nodemailer`/`ImapFlow`, BFF proxy tests). |
-| **SaaS UX, `Pricing v3` & Sanity v5 Site** | Owned **Pricing v3** API COGS modeling across 5 vendor APIs (`>=80%` modeled target gross margin, `6 -> 4` tiers) through CTO-approved release; standardized Tailwind v4 tokens (`17` components, `5` nav patterns); integrated a 4-step campaign prototype into React 19 views (`MagiqJourney`, `driver.js` tours, `@react-pdf/renderer`, `UsageLimitModal`); co-led the **Next.js 16 + Sanity v5 CMS** marketing rebuild; and drove E2E QA + backend Jest harnesses. |
-
----
-
-### 4. [vishankmishra.com — Personal Engineering Portfolio](https://github.com/vishankmishra/vishankmishra-portfolio)
-`Next.js App Router` · `TypeScript` · `Tailwind CSS` · `Playwright` · **Links:** [Live Site](https://www.vishankmishra.com) · [GitHub](https://github.com/vishankmishra/vishankmishra-portfolio)
-
-- Swiss-editorial developer portfolio featuring interactive architectural case studies, project modal drawers, smooth scrolling, and **Playwright** end-to-end visual and accessibility verification.
+  <a href="https://www.vishankmishra.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-portfolio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-portfolio-light.svg" />
+      <img alt="vishankmishra.com Swiss-editorial personal portfolio built with Next.js App Router, TypeScript, Tailwind CSS, and Playwright E2E verification" src="./assets/proj-portfolio-dark.svg" width="100%" />
+    </picture>
+  </a>
+  <p>
+    <strong>vishankmishra.com</strong> — Swiss-editorial Next.js &amp; TypeScript portfolio with Playwright E2E verification.<br />
+    <a href="https://www.vishankmishra.com"><strong>Live Portfolio</strong></a>
+  </p>
+</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -98,18 +114,14 @@ My strongest work sits where product ambiguity meets full-stack execution: turni
 ## Technical Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,vite,tailwind,redux,nodejs,express,fastapi,flask,mongodb,elasticsearch,firebase,docker,git,github,jest,figma&perline=10" alt="Core Technology Icons" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,vite,tailwind,redux,nodejs,express,fastapi,flask,mongodb,elasticsearch,firebase,docker,git,github,jest,figma&perline=10" alt="Technology icons: TypeScript, JavaScript, Python, React, Next.js, Vite, Tailwind CSS, Redux, Node.js, Express, FastAPI, Flask, MongoDB, Elasticsearch, Firebase, Docker, Git, GitHub, Jest, and Figma" />
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-groups-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-groups-light.svg" />
+    <img alt="Categorized stack across Frontend and UI, Backend and Auth, Search and Data, and AI, Analytics and QA" src="./assets/stack-groups-dark.svg" width="100%" />
+  </picture>
 </div>
-
-<br />
-
-| Domain | Technologies & Practical Capabilities |
-|---|---|
-| **Languages** | `TypeScript` · `JavaScript (ES6+)` · `Python (3.10 / 3.11)` · `HTML5` · `CSS3` |
-| **Frontend & Real-Time UI** | `React (18 / 19)` · `Next.js (14 / 16 App Router, Server Actions, BFF)` · `Vite` · `Tailwind CSS (v3 / v4)` · `Redux Toolkit` · `Zustand` · `TanStack React Query` · `Monaco Editor` · `Yjs (CRDT)` · `Chakra UI` · `Recharts` · `@react-pdf/renderer` · `driver.js` |
-| **Backend, Auth & Integrations** | `Node.js` · `Express (v4 / v5)` · `REST APIs` · `FastMCP` · `FastAPI (integration & configuration)` · `Flask (REST)` · `OAuth 2.0 (HMAC State)` · `AES-256-GCM` · `WebRTC via SuperViz SDK` · `Piston API v2` · `HubSpot CRM API` · `Salesforce CRM Connector` · `Nodemailer` · `ImapFlow` |
-| **Search, Databases & Infra** | `Elasticsearch v9` · `Typesense (R&D PoC)` · `MongoDB` · `Mongoose` · `Firebase Cloud Firestore` · `Docker` · `Git` · `Vercel` · `Render` |
-| **AI, Analytics & Quality** | `Gemini REST APIs` · `SentenceTransformers` · `Google Analytics 4` · `PostHog / HogQL` · `Sanity v5 CMS` · `Microsoft Clarity` · `PropelAuth` · `Jest` · `Pytest` · `Playwright` · `Figma` |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -119,35 +131,21 @@ My strongest work sits where product ambiguity meets full-stack execution: turni
 
 ## Experience, Leadership & Recognition
 
-### Engineering & Campus Leadership
-- **Associate Software Engineer | First Engineering Hire** — **MagiQ AI Pte. Ltd.** *(Singapore, Remote · Jul 2025 – Present)*
-- **Founder, PR Officer & Secretary** — **Entrepreneurship Cell (E-Cell), UCoE** *(IIT Bombay Collaboration · Aug 2022 – Jun 2025)*
-- **Founding Core Member & Joint Coordinator Head** — **Google Developer Student Clubs (GDSC), UCoE** *(Aug 2023 – May 2024)*
-- **Sub-Head, Public Relations** — **Students' Council, Universal College of Engineering** *(Aug 2022 – May 2023)*
-
-### Honors & Published Research
-| Recognition / Publication | Context & Details | Year |
-|---|---|---|
-| **Smart India Hackathon 2024 National Finals (Software Edition)** | National Finalist & Team Lead (`Team Byte_Benders`, Ministry of Law & Justice `SIH1699`) | `Dec 2024` |
-| **Aavishkar Research Convention — Runner-Up** | Represented UCoE's Best Final-Year Major Project (*ScryptSync*) | `2024–2025` |
-| **Published Research Paper — [`JETIR2504985`](https://www.jetir.org/papers/JETIR2504985.pdf)** | *"ScryptSync: Real time coding editor."* — JETIR Vol. 12, Issue 4, pp. j559–j566 | `Apr 2025` |
-| **National Entrepreneurship Challenge (`NEC`), IIT Bombay** | **All-India Rank 8** (`2022`) & **Top 15** (`2023`) | `2022–2023` |
-| **Finalist — *Eureka!* by IIT Bombay** | Asia's Largest Business Model Competition · *Mentored by Sumit Gupta (Founder, CoinDCX)* | `2022` |
-| **College Top Performer Award & Co-Curricular Gold Medal** | Universal College of Engineering — Student leadership & institutional impact | `Convocation` |
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/highlights-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/highlights-light.svg" />
+    <img alt="Experience and campus leadership at MagiQ AI, E-Cell UCoE, GDSC UCoE, and Students Council alongside SIH 2024 National Finals, Aavishkar Runner-Up, JETIR2504985 publication, IIT Bombay NEC and Eureka, and UCoE Convocation awards" src="./assets/highlights-dark.svg" width="100%" />
+  </picture>
+</div>
 
 <details>
-<summary><strong>Education & Verified Technical Credentials</strong> (click to expand)</summary>
+<summary><strong>Education, Leadership &amp; Verified Credentials</strong> (click to expand)</summary>
 
-<br />
-
-- **B.E. in Computer Engineering** — Universal College of Engineering, University of Mumbai *(Dec 2021 – Jul 2025)*
-- **Higher Secondary Certificate (HSC)** — Science Stream (`76.33%`) *(Jul 2019 – Aug 2021)*
-- **Google Cloud Career Readiness — Associate Cloud Engineer Track** · Google Cloud (`ID: kE1boZAK`, May 2024)
-- **AWS Academy Graduate — Introduction to Cloud Semester 1 (`60 Hours`)** · AWS Academy (Mar 2024)
-- **AWS Academy Graduate — Cloud Foundations** · AWS Academy (Oct 2022)
-- **Java Full-Stack Development Programme** · QSpiders (Jan 2025)
-- **SAP Code Unnati Advance Course** *(ML, IoT, Deep Learning, SAP ABAP on BTP)* · Edunet Foundation & SAP (2023–2024)
-- **Robotics Course Completion (`Firebird V / ATmega2560, 30 Hours`)** · UCoE e-Yantra Lab (Sep 2022)
+- **Roles & Leadership:** Associate Software Engineer at MagiQ AI (`Jul 2025 – Present`) · Founder, PR Officer & Secretary at E-Cell UCoE (`Aug 2022 – Jun 2025`) · Founding Core Member & Joint Coordinator Head at GDSC UCoE (`2023 – 2024`) · Sub-Head, Public Relations at Students' Council (`2022 – 2023`)
+- **Honors & Publication:** SIH 2024 National Finals (`SIH1699`, Team Lead) · Aavishkar Research Convention Runner-Up (*ScryptSync*) · [JETIR2504985](https://www.jetir.org/papers/JETIR2504985.pdf) (`Apr 2025`) · NEC 2022 AIR 8 & NEC 2023 Top 15 (IIT Bombay) · Eureka! Finalist (*Mentored by Sumit Gupta, CoinDCX*) · UCoE Top Performer & Co-Curricular Gold Medal
+- **Education:** B.E. in Computer Engineering, University of Mumbai (`2021 – 2025`) · HSC Science (`76.33%`)
+- **Certifications:** Google Cloud Career Readiness — Associate Cloud Engineer Track (`kE1boZAK`, May 2024) · AWS Academy Graduate — Intro to Cloud Sem 1 (`60h`, Mar 2024) & Cloud Foundations (`Oct 2022`) · SAP Code Unnati Advance (`2023–24`) · QSpiders Java Full-Stack (`Jan 2025`) · UCoE e-Yantra Robotics (`Sep 2022`)
 
 </details>
 
@@ -157,31 +155,35 @@ My strongest work sits where product ambiguity meets full-stack execution: turni
   <img alt="" src="./assets/divider-dark.svg" width="100%" />
 </picture>
 
-## GitHub Activity & Contribution Snake
+## Activity & Contribution Graph
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishankmishra/vishankmishra/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vishankmishra/vishankmishra/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Graph Snake" src="https://raw.githubusercontent.com/vishankmishra/vishankmishra/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishankmishra/vishankmishra/output/pacman-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vishankmishra/vishankmishra/output/pacman.svg" />
+    <img alt="Pac-Man eating Vishank Mishra's GitHub contribution graph" src="https://raw.githubusercontent.com/vishankmishra/vishankmishra/output/pacman-dark.svg" width="100%" />
   </picture>
 
-  <br /><br />
+  <details>
+    <summary><strong>Alternative View: Animated Contribution Snake</strong></summary>
+    <br />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishankmishra/vishankmishra/output/github-contribution-grid-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vishankmishra/vishankmishra/output/github-contribution-grid-snake.svg" />
+      <img alt="GitHub Contribution Graph Snake" src="https://raw.githubusercontent.com/vishankmishra/vishankmishra/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    </picture>
+  </details>
+
+  <br />
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=vishankmishra&theme=github-dark-blue&hide_border=true&background=0D1117&ring=10B981&fire=10B981&currStreakLabel=34D399" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=vishankmishra&theme=default&hide_border=true&ring=059669&fire=059669&currStreakLabel=047857" />
-    <img height="168" src="https://streak-stats.demolab.com/?user=vishankmishra&theme=github-dark-blue&hide_border=true&background=0D1117&ring=10B981&fire=10B981&currStreakLabel=34D399" alt="GitHub Streak Stats" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vishankmishra&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=34D399" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vishankmishra&layout=compact&hide_border=true&theme=default&title_color=059669" />
-    <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishankmishra&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=34D399" alt="Most Used Languages on GitHub" />
+    <img height="164" src="https://streak-stats.demolab.com/?user=vishankmishra&theme=github-dark-blue&hide_border=true&background=0D1117&ring=10B981&fire=10B981&currStreakLabel=34D399" alt="GitHub contribution streak statistics for vishankmishra" />
   </picture>
 
   <br />
-  <sub><em>Note: GitHub contribution and language cards reflect public GitHub repositories; full-time engineering work at MagiQ AI (Jul 2025 – Present) is primarily hosted on private GitLab repositories.</em></sub>
+  <sub><em>Public GitHub contributions only; primary production work at MagiQ AI (Jul 2025 – Present) lives on private GitLab.</em></sub>
 </div>
 
 <picture>
@@ -191,8 +193,7 @@ My strongest work sits where product ambiguity meets full-stack execution: turni
 </picture>
 
 <div align="center">
-  <h3>Let's Build Something Meaningful</h3>
-  <p>Open to <strong>Software Engineer</strong>, <strong>Full-Stack</strong>, <strong>Frontend</strong>, and <strong>Product Engineering</strong> opportunities.</p>
+  <p>Open to <strong>Software Engineer</strong>, <strong>Full-Stack</strong>, <strong>Frontend</strong>, and <strong>Product Engineering</strong> roles.</p>
   <p>
     <a href="https://www.vishankmishra.com"><img src="https://img.shields.io/badge/Website-vishankmishra.com-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Website" /></a>
     <a href="https://www.linkedin.com/in/vishankmishra/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>

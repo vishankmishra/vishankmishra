@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326" role="img" aria-label="Experience, campus leadership, hackathon finals, research publication, and awards">
+  <style>
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <rect x="6" y="6" width="584" height="314" rx="14" fill="#f8fafc" stroke="#dbe3ee" stroke-width="1.2" />
+  <text x="26" y="38" class="mono" font-size="13" font-weight="700" fill="#047857" letter-spacing="0.5">EXPERIENCE &amp; LEADERSHIP</text>
+  <line x1="26" y1="52" x2="568" y2="52" stroke="#dbe3ee" stroke-width="1" />
+  <rect x="26" y="70" width="96" height="25" rx="6" fill="#ecfdf5" />
+  <text x="74" y="86.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#047857">2025–NOW</text>
+  <text x="136" y="82" class="sans" font-size="15.5" font-weight="700" fill="#0f172a">Associate SWE · MagiQ AI</text>
+  <text x="136" y="102" class="sans" font-size="13" fill="#334155">First Engineering Hire (Remote)</text>
+  <rect x="26" y="120" width="96" height="25" rx="6" fill="#ecfdf5" />
+  <text x="74" y="136.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#047857">2022–25</text>
+  <text x="136" y="132" class="sans" font-size="15.5" font-weight="700" fill="#0f172a">Founder &amp; Secretary · E-Cell UCoE</text>
+  <text x="136" y="152" class="sans" font-size="13" fill="#334155">Startup Cell · IITB Collab</text>
+  <rect x="26" y="170" width="96" height="25" rx="6" fill="#ecfdf5" />
+  <text x="74" y="186.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#047857">2023–24</text>
+  <text x="136" y="182" class="sans" font-size="15.5" font-weight="700" fill="#0f172a">Founding Core &amp; Joint Coord. · GDSC</text>
+  <text x="136" y="202" class="sans" font-size="13" fill="#334155">Workshops &amp; Peer Cohorts</text>
+  <rect x="26" y="220" width="96" height="25" rx="6" fill="#ecfdf5" />
+  <text x="74" y="236.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#047857">2022–23</text>
+  <text x="136" y="232" class="sans" font-size="15.5" font-weight="700" fill="#0f172a">Sub-Head PR · Students' Council</text>
+  <text x="136" y="252" class="sans" font-size="13" fill="#334155">Universal College of Engg.</text>
+  <rect x="26" y="270" width="96" height="25" rx="6" fill="#ecfdf5" />
+  <text x="74" y="286.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#047857">2021–25</text>
+  <text x="136" y="282" class="sans" font-size="15.5" font-weight="700" fill="#0f172a">B.E. Computer Engineering</text>
+  <text x="136" y="302" class="sans" font-size="13" fill="#334155">University of Mumbai</text>
+
+  <rect x="606" y="6" width="588" height="314" rx="14" fill="#f8fafc" stroke="#dbe3ee" stroke-width="1.2" />
+  <text x="626" y="38" class="mono" font-size="13" font-weight="700" fill="#0284c7" letter-spacing="0.5">HONORS &amp; PUBLICATION</text>
+  <line x1="626" y1="52" x2="1172" y2="52" stroke="#dbe3ee" stroke-width="1" />
+  <rect x="626" y="70" width="96" height="25" rx="6" fill="#e0f2fe" />
+  <text x="674" y="86.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#0284c7">SIH 2024</text>
+  <text x="736" y="82" class="sans" font-size="15.5" font-weight="700" fill="#0f172a">National Finalist · Team Lead</text>
+  <text x="736" y="102" class="sans" font-size="13" fill="#334155">SIH1699 Software Edition</text>
+  <rect x="626" y="120" width="96" height="25" rx="6" fill="#e0f2fe" />
+  <text x="674" y="136.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#0284c7">AAVISHKAR</text>
+  <text x="736" y="132" class="sans" font-size="15.5" font-weight="700" fill="#0f172a">Runner-Up · Best Major Project</text>
+  <text x="736" y="152" class="sans" font-size="13" fill="#334155">Represented ScryptSync</text>
+  <rect x="626" y="170" width="96" height="25" rx="6" fill="#e0f2fe" />
+  <text x="674" y="186.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#0284c7">JETIR '25</text>
+  <text x="736" y="182" class="sans" font-size="15.5" font-weight="700" fill="#0f172a">Published Paper (JETIR2504985)</text>
+  <text x="736" y="202" class="sans" font-size="13" fill="#334155">ScryptSync · Apr 2025</text>
+  <rect x="626" y="220" width="96" height="25" rx="6" fill="#e0f2fe" />
+  <text x="674" y="236.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#0284c7">IIT BOMBAY</text>
+  <text x="736" y="232" class="sans" font-size="15.5" font-weight="700" fill="#0f172a">NEC AIR 8 · Top 15 · Eureka!</text>
+  <text x="736" y="252" class="sans" font-size="13" fill="#334155">Mentored by Sumit Gupta</text>
+  <rect x="626" y="270" width="96" height="25" rx="6" fill="#e0f2fe" />
+  <text x="674" y="286.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#0284c7">UCOE AWARD</text>
+  <text x="736" y="282" class="sans" font-size="15.5" font-weight="700" fill="#0f172a">Top Performer &amp; Gold Medal</text>
+  <text x="736" y="302" class="sans" font-size="13" fill="#334155">Co-Curricular Convocation</text>
+</svg>

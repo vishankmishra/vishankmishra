@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="MagiQ AI B2B SaaS engineering systems: Email Verification BFF, Growth Portal and Pricing v3, HubSpot and Salesforce CRM, FastMCP, and 15M+ Contacts Search ETL">
+  <style>
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <rect x="2" y="2" width="1196" height="336" rx="14" fill="#f8fafc" stroke="#dbe3ee" stroke-width="1.4" />
+  <rect x="2" y="2" width="1196" height="4" rx="2" fill="#059669" />
+
+  <rect x="26" y="20" width="276" height="24" rx="6" fill="#ecfdf5" />
+  <text x="36" y="36.5" class="mono" font-size="12" font-weight="700" fill="#047857">01 · B2B SAAS PLATFORM</text>
+  <text x="1172" y="36.5" text-anchor="end" class="mono" font-size="12" fill="#475569">JUL 2025 – PRESENT · SINGAPORE (REMOTE)</text>
+
+  <text x="26" y="74" class="sans" font-size="25" font-weight="800" fill="#0f172a">MagiQ AI — Core Systems &amp; 0→1 Ownership</text>
+  <rect x="26" y="94" width="568" height="106" rx="10" fill="#f1f5f9" stroke="#dbe3ee" stroke-width="1.2" />
+  <rect x="26" y="94" width="4.5" height="106" rx="2" fill="#059669" />
+  <rect x="44" y="107" width="186" height="22" rx="5" fill="#ecfdf5" />
+  <text x="52" y="122" class="mono" font-size="11.5" font-weight="700" fill="#047857">01 · BFF &amp; STREAMING</text>
+  <text x="242" y="123" class="sans" font-size="18" font-weight="800" fill="#0f172a">Email Verification Console</text>
+  <text x="44" y="155" class="sans" font-size="14.5" fill="#334155">• 6-route / 7-page Next.js 16 BFF</text>
+  <text x="44" y="179" class="sans" font-size="14.5" fill="#334155">• CSP isolation · 50MB CSV · 500K FastAPI cfg</text>
+  <rect x="606" y="94" width="568" height="106" rx="10" fill="#f1f5f9" stroke="#dbe3ee" stroke-width="1.2" />
+  <rect x="606" y="94" width="4.5" height="106" rx="2" fill="#0284c7" />
+  <rect x="624" y="107" width="186" height="22" rx="5" fill="#e0f2fe" />
+  <text x="632" y="122" class="mono" font-size="11.5" font-weight="700" fill="#0284c7">02 · GROWTH &amp; PRICING</text>
+  <text x="822" y="123" class="sans" font-size="18" font-weight="800" fill="#0f172a">Analytics Portal &amp; Pricing v3</text>
+  <text x="624" y="155" class="sans" font-size="14.5" fill="#334155">• 7-stage funnel (GA4 · HogQL · MongoDB)</text>
+  <text x="624" y="179" class="sans" font-size="14.5" fill="#334155">• COGS 6 → 4 tiers (&gt;=80% target margin)</text>
+  <rect x="26" y="214" width="568" height="106" rx="10" fill="#f1f5f9" stroke="#dbe3ee" stroke-width="1.2" />
+  <rect x="26" y="214" width="4.5" height="106" rx="2" fill="#0284c7" />
+  <rect x="44" y="227" width="186" height="22" rx="5" fill="#e0f2fe" />
+  <text x="52" y="242" class="mono" font-size="11.5" font-weight="700" fill="#0284c7">03 · CRM &amp; AI AGENTS</text>
+  <text x="242" y="243" class="sans" font-size="18" font-weight="800" fill="#0f172a">3-Tier CRM &amp; Python FastMCP</text>
+  <text x="44" y="275" class="sans" font-size="14.5" fill="#334155">• HubSpot &amp; Salesforce OAuth2 + AES-GCM</text>
+  <text x="44" y="299" class="sans" font-size="14.5" fill="#334155">• FastMCP server (3 tools · 8 countries · pytest)</text>
+  <rect x="606" y="214" width="568" height="106" rx="10" fill="#f1f5f9" stroke="#dbe3ee" stroke-width="1.2" />
+  <rect x="606" y="214" width="4.5" height="106" rx="2" fill="#059669" />
+  <rect x="624" y="227" width="186" height="22" rx="5" fill="#ecfdf5" />
+  <text x="632" y="242" class="mono" font-size="11.5" font-weight="700" fill="#047857">04 · SEARCH &amp; SAAS UX</text>
+  <text x="822" y="243" class="sans" font-size="18" font-weight="800" fill="#0f172a">15M+ ETL &amp; Core SaaS UI</text>
+  <text x="624" y="275" class="sans" font-size="14.5" fill="#334155">• Elasticsearch v9 ETL (96.43% enriched)</text>
+  <text x="624" y="299" class="sans" font-size="14.5" fill="#334155">• Typesense 384-d R&amp;D · React 19 · Sanity v5</text>
+</svg>

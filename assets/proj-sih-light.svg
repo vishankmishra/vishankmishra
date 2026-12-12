@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 226" width="1200" height="226" role="img" aria-label="Sansthaein and Samvidhan Smart India Hackathon 2024 National Finals educational constitutional RPG">
+  <defs>
+    <pattern id="grid-sih-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eef2f7" stroke-width="1" />
+    </pattern>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes flowSih { to { stroke-dashoffset: -24; } }
+    .flow { stroke-dasharray: 5 7; animation: flowSih 1.9s linear infinite; }
+  </style>
+
+  <rect x="2" y="2" width="1196" height="222" rx="14" fill="#f8fafc" stroke="#dbe3ee" stroke-width="1.4" />
+  <rect x="2" y="2" width="5" height="222" rx="2.5" fill="#0284c7" />
+
+  <rect x="34" y="22" width="270" height="24" rx="6" fill="#e0f2fe" />
+  <text x="44" y="38.5" class="mono" font-size="12" font-weight="700" fill="#0284c7">03 · SIH 2024 FINALS · SIH1699</text>
+
+  <rect x="316" y="22" width="206" height="24" rx="6" fill="#ecfdf5" />
+  <text x="326" y="38.5" class="mono" font-size="12" font-weight="700" fill="#047857">~2,500 BETA TESTERS</text>
+
+  <text x="34" y="82" class="sans" font-size="28" font-weight="800" fill="#0f172a">Sansthaein &amp; Samvidhan</text>
+  <text x="34" y="112" class="sans" font-size="15.5" font-weight="600" fill="#0284c7">Constitutional-Literacy RPG · 6-Member Team Lead</text>
+  <text x="34" y="140" class="sans" font-size="15" fill="#334155">5 Mini-Games · Gemini Q&amp;A &amp; Multi-Language Translation</text>
+  <text x="34" y="162" class="mono" font-size="12.5" fill="#475569">Ministry of Law &amp; Justice Handover (Dec 2024)</text>
+
+  <rect x="34" y="174" width="96" height="30" rx="7" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" /><text x="82.0" y="193.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">Godot 4.3</text>
+  <rect x="138" y="174" width="104" height="30" rx="7" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" /><text x="190.0" y="193.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">Flask REST</text>
+  <rect x="250" y="174" width="80" height="30" rx="7" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" /><text x="290.0" y="193.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">MongoDB</text>
+  <rect x="338" y="174" width="104" height="30" rx="7" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" /><text x="390.0" y="193.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">Gemini 1.5</text>
+  <rect x="450" y="174" width="112" height="30" rx="7" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" /><text x="506.0" y="193.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">YouTube API</text>
+
+  <!-- Right Civic RPG Diagram -->
+  <rect x="738" y="18" width="438" height="190" rx="12" fill="#f1f5f9" stroke="#dbe3ee" stroke-width="1.2" />
+  <rect x="738" y="18" width="438" height="190" rx="12" fill="url(#grid-sih-light)" opacity="0.6" />
+  <text x="758" y="42" class="mono" font-size="11.5" font-weight="700" fill="#475569">CIVIC RPG FLOW</text>
+
+  <path d="M 886 88 L 926 88" fill="none" stroke="#0284c7" stroke-width="2" class="flow" />
+  <path d="M 886 160 L 926 160" fill="none" stroke="#059669" stroke-width="2" class="flow" />
+  <path d="M 1024 124 L 1054 124" fill="none" stroke="#0284c7" stroke-width="2" class="flow" />
+  <path d="M 975 114 L 975 134" fill="none" stroke="#059669" stroke-width="1.6" />
+
+  <rect x="758" y="62" width="128" height="52" rx="8" fill="#ffffff" stroke="#dbe3ee" stroke-width="1.1" />
+  <text x="822" y="85" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#0f172a">Godot 4.3</text>
+  <text x="822" y="103" text-anchor="middle" class="mono" font-size="11" fill="#475569">RPG + 5 Games</text>
+
+  <rect x="758" y="134" width="128" height="52" rx="8" fill="#ffffff" stroke="#dbe3ee" stroke-width="1.1" />
+  <text x="822" y="157" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#0f172a">Gemini + YT</text>
+  <text x="822" y="175" text-anchor="middle" class="mono" font-size="11" fill="#475569">Q&amp;A · Video</text>
+
+  <rect x="926" y="62" width="98" height="52" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.1" stroke-opacity="0.7" />
+  <text x="975" y="85" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#0284c7">Flask</text>
+  <text x="975" y="103" text-anchor="middle" class="mono" font-size="11" fill="#334155">REST API</text>
+
+  <rect x="926" y="134" width="98" height="52" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.1" />
+  <text x="975" y="157" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#047857">i18n UX</text>
+  <text x="975" y="175" text-anchor="middle" class="mono" font-size="11" fill="#334155">Translate</text>
+
+  <rect x="1054" y="88" width="102" height="72" rx="8" fill="#ffffff" stroke="#dbe3ee" stroke-width="1.1" />
+  <text x="1105" y="120" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#0f172a">MongoDB</text>
+  <text x="1105" y="138" text-anchor="middle" class="mono" font-size="11" fill="#475569">Scores</text>
+</svg>
