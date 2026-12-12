@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Vishank Mishra — Software and Product Engineer">
+  <defs>
+    <pattern id="grid-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1c2430" stroke-width="1" />
+    </pattern>
+    <linearGradient id="accentGrad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="82%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="cardClip-dark">
+      <rect x="2" y="2" width="1196" height="336" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    @keyframes flowDash {
+      to { stroke-dashoffset: -28; }
+    }
+    .pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseDot 2.4s ease-in-out infinite;
+    }
+    .flow {
+      stroke-dasharray: 6 8;
+      animation: flowDash 1.8s linear infinite;
+    }
+  </style>
+
+  <!-- Outer Card -->
+  <rect x="2" y="2" width="1196" height="336" rx="16" fill="#0d1117" stroke="#263040" stroke-width="1.5" />
+  <g clip-path="url(#cardClip-dark)">
+    <rect x="2" y="2" width="1196" height="336" fill="url(#grid-dark)" />
+    <rect x="2" y="2" width="1196" height="336" fill="url(#glow-dark)" />
+    <!-- Top Accent Bar -->
+    <rect x="2" y="2" width="1196" height="4" fill="url(#accentGrad-dark)" />
+  </g>
+
+  <!-- Top Status Row -->
+  <rect x="44" y="34" width="322" height="28" rx="14" fill="#0d2b24" stroke="#10b981" stroke-width="1" stroke-opacity="0.55" />
+  <circle cx="62" cy="48" r="4.5" fill="#10b981" class="pulse" />
+  <text x="76" y="52" class="mono" font-size="11.5" font-weight="600" fill="#34d399" letter-spacing="0.6">OPEN TO SWE · FULL-STACK · PRODUCT</text>
+
+  <text x="1154" y="52" text-anchor="end" class="mono" font-size="11.5" fill="#6e7f96" letter-spacing="0.8">MUMBAI, IN · SINGAPORE (REMOTE)</text>
+
+  <!-- Name & Headline -->
+  <text x="44" y="120" class="sans" font-size="48" font-weight="800" fill="#f0f6fc" letter-spacing="-1.2">VISHANK MISHRA</text>
+
+  <text x="46" y="156" class="sans" font-size="18" font-weight="600" fill="#34d399">Software &amp; Product Engineer <tspan font-weight="400" fill="#9fb0c3">· Associate Software Engineer @ MagiQ AI</tspan></text>
+
+  <text x="46" y="192" class="sans" font-size="14.5" fill="#9fb0c3">First Engineering Hire building 0→1 B2B SaaS, security-isolated Next.js BFFs,</text>
+  <text x="46" y="214" class="sans" font-size="14.5" fill="#9fb0c3">CRM &amp; FastMCP integrations, 15M+ search ETL, and real-time CRDT systems.</text>
+
+  <!-- Bottom Capability Chips -->
+  <g>
+    <rect x="44" y="250" width="230" height="36" rx="8" fill="#18202c" stroke="#2a3647" stroke-width="1" />
+    <text x="159" y="272" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#f0f6fc">React 19 · Next.js 16 · TS</text>
+
+    <rect x="286" y="250" width="234" height="36" rx="8" fill="#18202c" stroke="#2a3647" stroke-width="1" />
+    <text x="403" y="272" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#f0f6fc">Node.js · Python · FastMCP</text>
+
+    <rect x="532" y="250" width="234" height="36" rx="8" fill="#18202c" stroke="#2a3647" stroke-width="1" />
+    <text x="649" y="272" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#f0f6fc">Search ETL · CRDT · WebRTC</text>
+  </g>
+
+  <!-- Right Systems Topology Panel -->
+  <rect x="812" y="76" width="344" height="220" rx="12" fill="#161b22" stroke="#263040" stroke-width="1.2" />
+  <circle cx="832" cy="96" r="4" fill="#ef4444" fill-opacity="0.8" />
+  <circle cx="846" cy="96" r="4" fill="#f59e0b" fill-opacity="0.8" />
+  <circle cx="860" cy="96" r="4" fill="#10b981" fill-opacity="0.9" />
+  <text x="1138" y="100" text-anchor="end" class="mono" font-size="10.5" fill="#6e7f96">systems.topology</text>
+  <line x1="812" y1="112" x2="1156" y2="112" stroke="#263040" stroke-width="1" />
+
+  <!-- Animated Connector Lines -->
+  <path d="M 936 154 L 954 154 L 954 196 L 972 196" fill="none" stroke="#10b981" stroke-width="1.8" class="flow" />
+  <path d="M 936 240 L 954 240 L 954 196" fill="none" stroke="#38bdf8" stroke-width="1.8" class="flow" />
+  <path d="M 1068 196 L 1090 196" fill="none" stroke="#10b981" stroke-width="1.8" class="flow" />
+
+  <!-- Topology Nodes -->
+  <rect x="830" y="132" width="106" height="44" rx="8" fill="#131922" stroke="#263040" stroke-width="1" />
+  <text x="883" y="151" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#f0f6fc">UI / SPA</text>
+  <text x="883" y="166" text-anchor="middle" class="mono" font-size="9.5" fill="#6e7f96">Next 16 · React</text>
+
+  <rect x="830" y="218" width="106" height="44" rx="8" fill="#131922" stroke="#263040" stroke-width="1" />
+  <text x="883" y="237" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#f0f6fc">SEARCH / AI</text>
+  <text x="883" y="252" text-anchor="middle" class="mono" font-size="9.5" fill="#6e7f96">ES v9 · FastMCP</text>
+
+  <rect x="972" y="174" width="96" height="44" rx="8" fill="#0d2b24" stroke="#10b981" stroke-width="1.2" />
+  <text x="1020" y="193" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#34d399">BFF / API</text>
+  <text x="1020" y="208" text-anchor="middle" class="mono" font-size="9.5" fill="#9fb0c3">CSP · OAuth2</text>
+
+  <rect x="1090" y="156" width="52" height="80" rx="8" fill="#0f2738" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.6" />
+  <text x="1116" y="191" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38bdf8">CRM</text>
+  <text x="1116" y="207" text-anchor="middle" class="mono" font-size="9.5" fill="#9fb0c3">Sync</text>
+  <circle cx="1116" cy="222" r="3" fill="#10b981" class="pulse" />
+</svg>

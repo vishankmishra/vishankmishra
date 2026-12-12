@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 212" width="1200" height="212" role="img" aria-label="Core Engineering Pillars">
+  <style>
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <g>
+    <rect x="8" y="8" width="376" height="196" rx="14" fill="#f8fafc" stroke="#dbe3ee" stroke-width="1.3" />
+    <rect x="8" y="8" width="376" height="3.5" rx="2" fill="#059669" />
+    <rect x="30" y="28" width="214" height="22" rx="6" fill="#ecfdf5" />
+    <text x="40" y="43" class="mono" font-size="10.5" font-weight="700" fill="#047857" letter-spacing="0.5">01 · PRODUCT &amp; MONETIZATION</text>
+    <text x="30" y="78" class="sans" font-size="20" font-weight="700" fill="#0f172a">0→1 Growth &amp; Pricing</text>
+    <line x1="30" y1="94" x2="362" y2="94" stroke="#dbe3ee" stroke-width="1" />
+    <circle cx="36" cy="119" r="3" fill="#059669" />
+    <text x="48" y="123" class="sans" font-size="13.5" fill="#475569">Pricing v3 unit economics (6 → 4 tiers)</text>
+    <circle cx="36" cy="147" r="3" fill="#059669" />
+    <text x="48" y="151" class="sans" font-size="13.5" fill="#475569">7-stage funnel: GA4, HogQL, MongoDB</text>
+    <circle cx="36" cy="175" r="3" fill="#059669" />
+    <text x="48" y="179" class="sans" font-size="13.5" fill="#475569">17-component Tailwind v4 design system</text>
+  </g>
+  <g>
+    <rect x="412" y="8" width="376" height="196" rx="14" fill="#f8fafc" stroke="#dbe3ee" stroke-width="1.3" />
+    <rect x="412" y="8" width="376" height="3.5" rx="2" fill="#0284c7" />
+    <rect x="434" y="28" width="214" height="22" rx="6" fill="#e0f2fe" />
+    <text x="444" y="43" class="mono" font-size="10.5" font-weight="700" fill="#0284c7" letter-spacing="0.5">02 · FULL-STACK &amp; SECURITY</text>
+    <text x="434" y="78" class="sans" font-size="20" font-weight="700" fill="#0f172a">BFF Proxies &amp; 3-Tier CRM</text>
+    <line x1="434" y1="94" x2="766" y2="94" stroke="#dbe3ee" stroke-width="1" />
+    <circle cx="440" cy="119" r="3" fill="#0284c7" />
+    <text x="452" y="123" class="sans" font-size="13.5" fill="#475569">Next.js 16 BFF + &lt;=50 MB stream CSV</text>
+    <circle cx="440" cy="147" r="3" fill="#0284c7" />
+    <text x="452" y="151" class="sans" font-size="13.5" fill="#475569">HubSpot &amp; Salesforce OAuth 2.0 + AES-GCM</text>
+    <circle cx="440" cy="175" r="3" fill="#0284c7" />
+    <text x="452" y="179" class="sans" font-size="13.5" fill="#475569">FastAPI/Celery configs · Express v5 APIs</text>
+  </g>
+  <g>
+    <rect x="816" y="8" width="376" height="196" rx="14" fill="#f8fafc" stroke="#dbe3ee" stroke-width="1.3" />
+    <rect x="816" y="8" width="376" height="3.5" rx="2" fill="#059669" />
+    <rect x="838" y="28" width="214" height="22" rx="6" fill="#ecfdf5" />
+    <text x="848" y="43" class="mono" font-size="10.5" font-weight="700" fill="#047857" letter-spacing="0.5">03 · SEARCH, AI &amp; REAL-TIME</text>
+    <text x="838" y="78" class="sans" font-size="20" font-weight="700" fill="#0f172a">15M+ ETL &amp; CRDT Systems</text>
+    <line x1="838" y1="94" x2="1170" y2="94" stroke="#dbe3ee" stroke-width="1" />
+    <circle cx="844" cy="119" r="3" fill="#059669" />
+    <text x="856" y="123" class="sans" font-size="13.5" fill="#475569">Elasticsearch v9 ETL (96.43% enriched)</text>
+    <circle cx="844" cy="147" r="3" fill="#059669" />
+    <text x="856" y="151" class="sans" font-size="13.5" fill="#475569">Typesense 384-d R&amp;D · Python FastMCP</text>
+    <circle cx="844" cy="175" r="3" fill="#059669" />
+    <text x="856" y="179" class="sans" font-size="13.5" fill="#475569">Monaco + Yjs CRDT · WebRTC · Piston v2</text>
+  </g>
+</svg>
