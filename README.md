@@ -31,7 +31,7 @@
 
 Product-minded **Software Engineer** building full-stack B2B SaaS products at **[MagiQ AI](https://magiqai.io/)**, partnering directly with the CTO to turn early product requirements into shipped software.
 
-- **Designation:** Associate Software Engineer *(Jul 2025 – Present · Singapore, Remote)*
+- **Designation:** Software Engineer *(Jul 2025 – Present · Singapore, Remote)*
 - **Distinction:** First Engineering Hire
 - **Education:** B.E. Computer Engineering, University of Mumbai *(2025)*
 
@@ -142,7 +142,7 @@ Product-minded **Software Engineer** building full-stack B2B SaaS products at **
 <details>
 <summary><strong>Education, Leadership &amp; Verified Credentials</strong> (click to expand)</summary>
 
-- **Roles & Leadership:** Associate Software Engineer at MagiQ AI (`Jul 2025 – Present`) · Founder, PR Officer & Secretary at E-Cell UCoE (`Aug 2022 – Jun 2025`) · Founding Core Member & Joint Coordinator Head at GDSC UCoE (`2023 – 2024`) · Sub-Head, Public Relations at Students' Council (`2022 – 2023`)
+- **Roles & Leadership:** Software Engineer at MagiQ AI (`Jul 2025 – Present`) · Founder, PR Officer & Secretary at E-Cell UCoE (`Aug 2022 – Jun 2025`) · Founding Core Member & Joint Coordinator Head at GDSC UCoE (`2023 – 2024`) · Sub-Head, Public Relations at Students' Council (`2022 – 2023`)
 - **Honors & Publication:** SIH 2024 National Finals (`SIH1699`, Team Lead) · Aavishkar Research Convention Runner-Up (*ScryptSync*) · [JETIR2504985](https://www.jetir.org/papers/JETIR2504985.pdf) (`Apr 2025`) · NEC 2022 AIR 8 & NEC 2023 Top 15 (IIT Bombay) · Eureka! Finalist (*Mentored by Sumit Gupta, CoinDCX*) · UCoE Top Performer & Co-Curricular Gold Medal
 - **Education:** B.E. in Computer Engineering, University of Mumbai (`2021 – 2025`) · HSC Science (`76.33%`)
 - **Certifications:** Google Cloud Career Readiness — Associate Cloud Engineer Track (`kE1boZAK`, May 2024) · AWS Academy Graduate — Intro to Cloud Sem 1 (`60h`, Mar 2024) & Cloud Foundations (`Oct 2022`) · SAP Code Unnati Advance (`2023–24`) · QSpiders Java Full-Stack (`Jan 2025`) · UCoE e-Yantra Robotics (`Sep 2022`)
